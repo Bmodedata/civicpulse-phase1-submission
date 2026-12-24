@@ -108,6 +108,6 @@ The one-command rebuild is run with:
 
 The pipeline stages the monthly loads, rebuilds the warehouse and eight Parquet exports, validates expected row counts and privacy schemas, performs an exact-value check for consumer names and contact numbers, runs the automated tests, and publishes validated outputs.
 
-Latest verified rebuild: 36,518 source rows accounted for as 30,475 clean records and 6,043 rejects; all eight Parquet exports validated; 25 automated tests passed. The exact-value privacy check found no matching consumer names or contact numbers in the checked outputs. This check does not detect every possible partial, embedded, or transformed value.
+Latest verified rebuild: 36,518 source rows accounted for as 30,475 clean records and 6,043 rejects; all eight Parquet exports validated; 27 automated tests passed. The exact-value privacy check found no matching consumer names or contact numbers in the checked outputs. This check does not detect every possible partial, embedded, or transformed value.
 
 Raw source files remained unchanged. See [Week 4 privacy and rebuild validation](docs/week4-privacy-rebuild.md) for the detailed checks and results.
