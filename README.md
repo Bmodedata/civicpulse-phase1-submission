@@ -104,7 +104,7 @@ The repository maintainer coordinates integration, reviews contributions, mainta
 
 The one-command rebuild is run with:
 
-    python pipeline.py
+python pipeline.py
 
 The pipeline stages the monthly loads, rebuilds the warehouse and eight Parquet exports, validates expected row counts and privacy schemas, performs an exact-value check for consumer names and contact numbers, runs the automated tests, and publishes validated outputs.
 
