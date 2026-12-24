@@ -13,7 +13,7 @@ from build_warehouse import build_warehouse, PARQUET_TABLES
 
 
 ROOT = Path(__file__).resolve().parent
-RAW_DIR = ROOT / "data" / "raw"
+RAW_DIR = Path(os.getenv("CIVICPULSE_RAW_DIR", ROOT / "data" / "raw")).resolve()
 TARGETS_PATH = RAW_DIR / "VUVL_dockets_targets.csv"
 STAGING_ROOT = ROOT / ".pipeline_staging"
 DB_PATH = ROOT / "civicpulse_12month.duckdb"
