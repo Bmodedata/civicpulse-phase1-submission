@@ -26,7 +26,25 @@ Install dependencies:
 
     python pipeline.py
 
-The pipeline rebuilds the 12-month dataset from the raw CSV sources, validates the database and Parquet outputs, checks for retained consumer names and contact values, runs the automated tests, and publishes validated outputs. Raw source files are not modified.
+## Raw Source Data
+
+The original monthly docket CSV files and targets file are not included in this repository because they contain sensitive consumer information.
+
+Before running the pipeline, obtain the authorised private source files:
+
+- 12 monthly docket CSV files covering November 2025 to October 2026.
+- `VUVL_dockets_targets.csv`.
+
+Keep these files in a private local directory outside the repository.
+
+## Run the Pipeline
+
+The pipeline uses `data/raw` by default. If the source files are stored elsewhere, configure the source directory before running the pipeline.
+
+For Windows PowerShell:
+
+```powershell
+$env:CIVICPULSE_RAW_DIR = "C:\path\to\private\source\folder"
 
 ## Team Role Split & Responsibilities
 
