@@ -37,6 +37,17 @@ Before running the pipeline, obtain the authorised private source files:
 
 Keep these files in a private local directory outside the repository.
 
+## ## Raw Source Data
+
+The original monthly docket CSV files and targets file are not included in this repository because they contain sensitive consumer information.
+
+Before running the pipeline, obtain the authorised private source files:
+
+- 12 monthly docket CSV files covering November 2025 to October 2026.
+- `VUVL_dockets_targets.csv`.
+
+Keep these files in a private local directory outside the repository.
+
 ## Run the Pipeline
 
 The pipeline uses `data/raw` by default. If the source files are stored elsewhere, configure the source directory before running the pipeline.
@@ -45,7 +56,23 @@ For Windows PowerShell:
 
 ```powershell
 $env:CIVICPULSE_RAW_DIR = "C:\path\to\private\source\folder"
+```
 
+Install dependencies:
+
+```powershell
+pip install -r requirements.txt
+```
+
+Run the pipeline:
+
+```powershell
+python pipeline.py
+```
+
+The pipeline loads the 12 monthly source files, validates and processes the records, rebuilds the DuckDB warehouse and eight Parquet exports, performs privacy checks, runs the automated tests, and publishes validated outputs.
+
+The pipeline does not modify the original raw source files. Do not add private source CSVs to Git or upload them to GitHub.
 ## Team Role Split & Responsibilities
 
 | Module | Lead | Support / Collaborator | What This Role Actually Does |
