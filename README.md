@@ -22,22 +22,8 @@ Install dependencies:
 
     pip install -r requirements.txt
 
-## Run the pipeline
-
-    python pipeline.py
 
 ## Raw Source Data
-
-The original monthly docket CSV files and targets file are not included in this repository because they contain sensitive consumer information.
-
-Before running the pipeline, obtain the authorised private source files:
-
-- 12 monthly docket CSV files covering November 2025 to October 2026.
-- `VUVL_dockets_targets.csv`.
-
-Keep these files in a private local directory outside the repository.
-
-## ## Raw Source Data
 
 The original monthly docket CSV files and targets file are not included in this repository because they contain sensitive consumer information.
 
