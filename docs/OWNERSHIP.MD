@@ -25,11 +25,11 @@ Ownership does not mean working alone. Other team members can contribute to any 
 
 | Work Area | Primary Owner | Backup Owner | Confirmation Status |
 |---|---|---|---|
-| Features | To Be Done | To Be Done | Pending |
-| Forecasting | To Be Done | To Be Done | Pending |
-| Backtest | To Be Done | To Be Done | Pending |
+| Features |  Adebola | To Be Done | Pending |
+| Forecasting | Shwetha| To Be Done | Pending |
+| Backtest | Adebola | To Be Done | Pending |
 | Resolution Model | To Be Done | To Be Done | Pending |
-| Service | To Be Done | To Be Done | Pending |
+| Service | Anubha | To Be Done | Pending |
 | Deployment | To Be Done | To Be Done | Pending |
 
 An assignment changes to **Confirmed** only after both the primary and backup owners have accepted it.
