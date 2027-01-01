@@ -1,0 +1,4 @@
+area_classification,classification_status,test_records,MAE_hours,P90_error_hours
+Rural,confirmed,872,43.09046966714161,106.91218942476152
+Urban,documented_phase1,2723,16.216588686317014,38.75624184044445
+Urban,provisional,1760,36.664706785355456,72.02773910935106
