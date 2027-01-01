@@ -12,3 +12,8 @@ data/clean/
 
 # Temporary pipeline rebuild files
 .pipeline_staging/
+
+# Local MLflow tracking data
+mlflow.db
+mlruns/
+mlartifacts/
